@@ -1,7 +1,5 @@
 Hi, I'm Shu.
 
-[Seraph](https://github.com/shu-chen-dot-ca/Seraph) is my github agent. 
-
 <!-- merged-prs:start -->
 [Seraph](https://github.com/shu-chen-dot-ca/Seraph) has merged [188 PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests) across 50 repositories with a merge rate of 87% ([56 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests), [28 closed](https://github.com/search?q=is%3Apr+is%3Aclosed+is%3Aunmerged+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests)) and co-authored 3 more
 
