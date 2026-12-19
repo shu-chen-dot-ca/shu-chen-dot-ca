@@ -3,7 +3,7 @@ Hi, I'm Shu.
 I build [Seraph](https://github.com/shu-chen-dot-ca/seraph), coding agents that contribute to open source on their own. These are its pull requests:
 
 <!-- merged-prs-counts:start -->
-**[272 merged](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests)** in 65 projects · **84%** merge rate · [49 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests) · [50 closed](https://github.com/search?q=is%3Apr+is%3Aclosed+is%3Aunmerged+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests)
+**[273 merged](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests)** in 65 projects · **85%** merge rate · [51 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests) · [50 closed](https://github.com/search?q=is%3Apr+is%3Aclosed+is%3Aunmerged+is%3Apublic+author%3Ashu-chen-dot-ca+-user%3Ashu-chen-dot-ca&type=pullrequests)
 
 <!-- merged-prs-counts:end -->
 
